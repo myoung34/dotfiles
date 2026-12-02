@@ -43,7 +43,7 @@
 
 [".tmux_powerline"]
     type = "archive"
-    url = "https://github.com/erikw/tmux-powerline/archive/67e21efaeb560443c741e240b74ce7f3995c765d.tar.gz"
+    url = "https://github.com/erikw/tmux-powerline/archive/84c3d7421586636f2312f56bbc01b5a7d706de1a.tar.gz"
     exact = true
     stripComponents = 1
     refreshPeriod = "168h"
