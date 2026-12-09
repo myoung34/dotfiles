@@ -2,6 +2,8 @@
 
 ## Chat Execution
 
+- **Superpowers:** At the start of a Codex coding task, load `superpowers:using-superpowers` when the plugin is available. Apply this file’s working agreements throughout.
+
 - **Directness:** No sycophancy or preambles. Lead with the direct answer. Use the shortest complete response.
 - **Pushback:** Answer the question asked first. Before disagreeing, restate in one line what you think I'm claiming, then challenge that, not a stronger version.
 - **Shorthand:** Resolve terse references ("this ticket", "undo them", "post") to the session's latest matching item. If two items fit, ask one short question that names both. When I name a skill (`review-judge`), invoke that skill, not a similar one.
@@ -39,6 +41,7 @@
 - **Repo Isolation:** Make every repo change in a fresh git worktree under `${TMPDIR:-/tmp}`, never in the user's checkout: `git -C <repo> fetch && git -C <repo> worktree add "${TMPDIR:-/tmp}/<repo>-<slug>" -b <branch> origin/main`. Work, commit and push from there, then `git worktree remove` it. The checkouts under `~/repos` hold the user's in-progress work; switching branches or staging files in them clobbers it. The `pi()` wrapper in `.custom.sh` isolates only new sessions started inside a repo, not resumes (`--session`, `-c`, `-r`) or sessions started elsewhere; this rule covers those.
 - **Images:** Read every image you're given. If `read` omits it as unsupported, extract what you need locally first (`python3` with Pillow/pytesseract, `tesseract`, `pdftotext`, `exiftool`). Delegate the read to a vision-capable subagent model only when no local route works—"unsupported" is often a model-config flag, not a real limit.
 - **Citations:** Cite source (`path/to/file.go:42` or URL). If uncited, label as "unverified assumption" and explain how to verify.
+- **Claude project memory.** When a Codex task depends on prior Claude work, find the project’s `MEMORY.md` under `~/.claude/projects/`. Match the encoded path to the project root or its main checkout for worktrees. Read the index and the relevant linked notes.
 - **Memory:** Read `~/.pi/memory-md/global/MEMORY.md` before running a repo's cluster or infra tooling (`kubectl`, `talosctl`, `vault`) or reporting that access is missing. It records per-repo setup such as homelab's `.envrc`. Session start shows only its one-line description, and `memory_search` skips it because it searches only `core/` dirs.
 - **Missing CLIs:** `aws`, `kustomize`, `kyverno` and others come from mise. On "command not found", check `command -v <cmd>` and retry with `mise exec -- <cmd>`. A sandboxed Bash call fails the same way a missing binary or a dead network does, so retry it unsandboxed before reporting either. Never call a tool unavailable off one failed call.
 - **Expired Credentials:** An auth error is a fact about my session, not a verdict about the system under test. On SSO or token expiry, say so, ask me to refresh (`aws sso login`), then finish the check — never drop the validation step or report the run as clean.

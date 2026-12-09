@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+
+# Marketplace revision {{ include "dot_config/codex/dot_agents/plugins/marketplace.json" | sha256sum }}
+marketplace_root={{ joinPath .chezmoi.destDir ".config" "codex" | quote }}
+
+if ! command -v codex >/dev/null 2>&1; then
+  echo "chezmoi: Codex CLI missing. See Codex setup in the dotfiles README." >&2
+  exit 0
+fi
+
+codex plugin marketplace add "$marketplace_root"
+codex plugin add ponytail@dotfiles-agents
+codex plugin add superpowers@dotfiles-agents
+codex features enable memories
