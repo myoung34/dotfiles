@@ -1,0 +1,30 @@
+{
+  "name": "dotfiles-agents",
+  "plugins": [
+    {
+      "name": "ponytail",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/DietrichGebert/ponytail.git",
+        "sha": "e3ba2aa6f1e6f0bc4d69eb09c9f0d0a93af56156"{{/* renovate: git-refs git main # pragma: allowlist secret */}}
+      }
+    },
+    {
+      "name": "superpowers",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/obra/superpowers.git",
+        "sha": "22f0b463e7a5e579904dd6211a520321035526f7"{{/* renovate: git-tags semver-coerced v7.0.2 # pragma: allowlist secret */}}
+      }
+    },
+    {
+      "name": "crit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/tomasz-tomczyk/crit.git",
+        "sha": "2813c2538f244963c2fd3fb15b9b4917d4cc14af",{{/* renovate: git-refs git main # pragma: allowlist secret */}}
+        "path": "./integrations/codex/plugin/crit"
+      }
+    }
+  ]
+}
