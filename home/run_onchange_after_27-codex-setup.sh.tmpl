@@ -1,7 +1,7 @@
 #!/bin/sh
 set -eu
 
-# Marketplace revision {{ include "dot_config/codex/dot_agents/plugins/marketplace.json" | sha256sum }}
+# Marketplace revision {{ include "dot_config/codex/dot_agents/plugins/marketplace.json.tmpl" | sha256sum }}
 marketplace_root={{ joinPath .chezmoi.destDir ".config" "codex" | quote }}
 
 if ! command -v codex >/dev/null 2>&1; then

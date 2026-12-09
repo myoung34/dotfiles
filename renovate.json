@@ -79,6 +79,16 @@
       "depNameTemplate": "johannesjo/parallel-code",
       "datasourceTemplate": "github-releases",
       "extractVersionTemplate": "^v(?<version>.+)$"
+    },
+    {
+      "description": "Codex marketplace commit pins",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^home\\/dot_config\\/codex\\/dot_agents\\/plugins\\/marketplace\\.json\\.tmpl$/"
+      ],
+      "matchStrings": [
+        "\"url\":\\s*\"(?<packageName>https://github\\.com/(?<depName>[^/\"\\s]+/[^/\"\\s]+)\\.git)\",\\s*\"sha\":\\s*\"(?<currentDigest>[0-9a-f]{40})\",?\\{\\{/\\* renovate: (?<datasource>git-refs|git-tags) (?<versioning>git|semver-coerced) (?<currentValue>\\S+) "
+      ]
     }
   ],
   "automerge": true,
