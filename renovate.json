@@ -89,6 +89,28 @@
       "matchStrings": [
         "\"url\":\\s*\"(?<packageName>https://github\\.com/(?<depName>[^/\"\\s]+/[^/\"\\s]+)\\.git)\",\\s*\"sha\":\\s*\"(?<currentDigest>[0-9a-f]{40})\",?\\{\\{/\\* renovate: (?<datasource>git-refs|git-tags) (?<versioning>git|semver-coerced) (?<currentValue>\\S+) "
       ]
+    },
+    {
+      "description": "Claude Code marketplace tag pins (repo + ref pairs)",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^home/dot_claude/private_settings\\.json$/"
+      ],
+      "matchStrings": [
+        "\"repo\":\\s*\"(?<depName>[^\"]+)\",\\s*\"ref\":\\s*\"(?<currentValue>[^\"]+)\""
+      ],
+      "datasourceTemplate": "github-tags"
+    },
+    {
+      "description": "Pi git package tag pins",
+      "customType": "regex",
+      "managerFilePatterns": [
+        "/^home/run_onchange_26-pi-settings\\.sh$/"
+      ],
+      "matchStrings": [
+        "git:github\\.com/(?<depName>[^@\"\\s]+)@(?<currentValue>[^\"\\s]+)"
+      ],
+      "datasourceTemplate": "github-tags"
     }
   ],
   "automerge": true,
