@@ -96,14 +96,15 @@
     "ponytail": {
       "source": {
         "source": "github",
-        "repo": "DietrichGebert/ponytail"
+        "repo": "DietrichGebert/ponytail",
+        "ref": "v5.4.0"
       }
     },
     "superpowers-dev": {
       "source": {
         "source": "github",
         "repo": "obra/superpowers",
-        "ref": "v7.0.2"
+        "ref": "v7.1.0"
       }
     }
   },
