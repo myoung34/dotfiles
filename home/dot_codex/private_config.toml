@@ -1,0 +1,122 @@
+model = "gpt-6.2-astra"
+model_reasoning_effort = "high"
+sandbox_mode = "workspace-write"
+approval_policy = "never"
+project_doc_max_bytes = 65536
+[projects."/Users/myoung/Library/Application Support/com.conductor.app/bin"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/repos/meanwhile/meanwhile"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/conductor/repos/homelab"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/repos/meanwhile/argocd"]
+trust_level = "trusted"
+
+[tui]
+screen_reader_detection_done = true
+resume_cwd = "session"
+
+[tui.model_availability_nux]
+"gpt-6.1-sol" = 4
+
+[mcp_servers.datadog-us3]
+url = "https://mcp.us3.datadoghq.com/v1/mcp"
+
+[hooks.state]
+
+[hooks.state."/Users/myoung/repos/meanwhile/meanwhile/.codex/hooks.json:post_tool_use:0:0"]
+trusted_hash = "sha256:260e35f8c0c200c8dbb52904b9fa959c2d37e2a57556afb4fdfd7bb8c2e1b618"
+
+[hooks.state."/Users/myoung/.codex/hooks.json:session_start:0:0"]
+enabled = true
+trusted_hash = "sha256:94b4d1a902ec6b5098ba63efae732f362d7348f600f2a83a4a710ea7db4a5545"
+
+[hooks.state."/Users/myoung/.codex/hooks.json:user_prompt_submit:0:0"]
+enabled = true
+trusted_hash = "sha256:8ea1302cbe5790e03a4ef2956313c1dd48a55600551e062ee61c3b629e2a39d1"
+
+[hooks.state."/Users/myoung/.codex/hooks.json:pre_tool_use:0:0"]
+enabled = true
+trusted_hash = "sha256:d340f2675d1df6ba85b244e63fb3694c8846e462df83f61eabf73f630e13ffc1"
+
+[hooks.state."/Users/myoung/.codex/hooks.json:permission_request:0:0"]
+enabled = true
+trusted_hash = "sha256:7fb4c3c54bf4b64e94ec9419a803220f30b7e552dfb4a4806d194b439b58f3ca"
+
+[hooks.state."/Users/myoung/.codex/hooks.json:post_tool_use:0:0"]
+enabled = true
+trusted_hash = "sha256:b0315c94b3f571e1c012f96f440d38fd05623315bd2b4e228ec279d88fbc9497"
+
+[hooks.state."/Users/myoung/.codex/hooks.json:subagent_start:0:0"]
+enabled = true
+trusted_hash = "sha256:7ef9befd6593a9688b2d7af35fde4c75fad19fcfa18433e29a1d1f0fdff463b8"
+
+[hooks.state."/Users/myoung/.codex/hooks.json:subagent_stop:0:0"]
+enabled = true
+trusted_hash = "sha256:a3ed7e150b979121fb95690f1afd082f04da0281adc1e63af79bf1236fa745bc"
+
+[hooks.state."/Users/myoung/.codex/hooks.json:stop:0:0"]
+enabled = true
+trusted_hash = "sha256:d54c9f2b224964fbdf3781415e5be68f2d92f0be2d413ef527f679c06559603a"
+
+[hooks.state."/Users/myoung/.codex/hooks.json:interrupt:0:0"]
+enabled = true
+trusted_hash = "sha256:67367d1424906a2466d515df86633a43e3f4c615de479bea4cb72265dd16b56c"
+
+[hooks.state."ponytail@dotfiles-agents:hooks/claude-codex-hooks.json:session_start:0:0"]
+trusted_hash = "sha256:5f81d38f47448a1581c08ec877e044d9e04dd6f814dce3f2671f7a8edadd719b"
+trusted_content_hash = "sha256:96cfaf592715fd5ce060229a9fe1db40474ce0fd1f3482d8db73cafdc5fd2783"
+
+[hooks.state."ponytail@dotfiles-agents:hooks/claude-codex-hooks.json:user_prompt_submit:0:0"]
+trusted_hash = "sha256:6a6f42bc3b58d6262db38bfd74d7f340fcca2b09cdb134aad365063f0bfefca4"
+trusted_content_hash = "sha256:96cfaf592715fd5ce060229a9fe1db40474ce0fd1f3482d8db73cafdc5fd2783"
+
+[hooks.state."ponytail@dotfiles-agents:hooks/claude-codex-hooks.json:subagent_start:0:0"]
+trusted_hash = "sha256:1423b56c1322f96c8f74c51c1e7ae9a047b904c1fa43ee9165d462fd7a6e70ef"
+trusted_content_hash = "sha256:96cfaf592715fd5ce060229a9fe1db40474ce0fd1f3482d8db73cafdc5fd2783"
+
+[sandbox_workspace_write]
+network_access = true
+
+[marketplaces.dotfiles-agents]
+source_type = "local"
+source = "/Users/myoung/.config/codex"
+
+[plugins."ponytail@dotfiles-agents"]
+enabled = true
+
+[plugins."superpowers@dotfiles-agents"]
+enabled = true
+
+[features]
+memories = true
+
+[projects."/Users/myoung"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/repos/github"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/orca/workspaces/debug-build-fails"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/orca/workspaces/debug-fails"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/orca/workspaces/test"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/orca/workspaces/asdf"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/orca/workspaces/review-cluster41-ai"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/orca/workspaces/meanwhile/graviton"]
+trust_level = "trusted"
+
+[projects."/Users/myoung/orca/workspaces/meanwhile/debug-uncaught-script-error"]
+trust_level = "trusted"
